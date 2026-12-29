@@ -73,7 +73,7 @@ Other files in `patches/` are yours and are never changed. The trial applies the
 
 ## Security
 
-Update and Customize always run the latest scripts from `loopandlearn/customization-builder`, with your `GH_PAT`. That token can write to every repository you have write access to, so only use this if you trust Loop and Learn with that access.
+Setup, Update and Customize always run the latest scripts from `loopandlearn/customization-builder`, with your `GH_PAT`. That token can write to every repository you have write access to, so only use this if you trust Loop and Learn with that access.
 
 ## How Update and Customize work
 
