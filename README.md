@@ -70,7 +70,10 @@ Other files in `patches/` are yours and are never changed. The trial applies the
 - `xdrip_cgm` is not supported. It needs a submodule cloned after the patch is applied, which the patch folder does not do. Builds that need it must use the GitHub workflow, not this one.
 - Some customizations conflict with each other, for example `low_carb_limit` and `high_carb_limit`. The summary names the pair.
 - Patch files are copied verbatim from upstream. The builder checks that they apply in order, not what they change.
-- The builder code from upstream runs with your `GH_PAT`.
+
+## Security
+
+Update and Customize always run the latest scripts from `loopandlearn/customization-builder`, with your `GH_PAT`. That token can write to every repository you have write access to, so only use this if you trust Loop and Learn with that access.
 
 ## How Update and Customize work
 
